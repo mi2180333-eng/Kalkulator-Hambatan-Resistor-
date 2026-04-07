@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kalkulator Resistor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Kalkulator Resistor</h1>
+
+  <div class="container">
+    <div class="resistor">
+      <div class="lead left"></div>
+      <div class="body">
+        <div id="band1" class="band"></div>
+        <div id="band2" class="band"></div>
+        <div id="band3" class="band"></div>
+        <div id="band4" class="band"></div>
+      </div>
+      <div class="lead right"></div>
+    </div>
+
+    <div class="controls">
+      <label>Gelang 1:</label>
+      <select id="color1"></select>
+
+      <label>Gelang 2:</label>
+      <select id="color2"></select>
+
+      <label>Gelang 3 (Pengali):</label>
+      <select id="color3"></select>
+
+      <label>Gelang 4 (Toleransi):</label>
+      <select id="color4"></select>
+
+      <button onclick="hitungResistor()">Hitung</button>
+      <p id="hasil"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+<footer class="copyright">
+  Kalkulator Resistor by Muhamad Irfan © 2026
+</footer>
+
+</body>
+</html>
